@@ -3,9 +3,9 @@ Welcome to the ToroQuest wiki!
 # Civilizations
 
 ## Reputation 
-- ways to gain an lose rep
-- reputation levels
-- GUI
+[Reputation](Reputation)
+
+
 
 ## Earth
 - icon
