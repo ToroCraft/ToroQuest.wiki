@@ -2,7 +2,7 @@ Every player in the game has an independent reputation level with each civilizat
 
 --GUI SCREENSHOT--
 
-+++ Reputation Levels:
+### Reputation Levels:
 * **Hero** (1000 or greater)
 * **Ally** (100 or greater)
 * **Friend** (10 or greater)
