@@ -1,15 +1,20 @@
-##Earth
+ToroQuest builds upon vanilla Minecraft villages, giving them new structures and entities.  Every village is randomly assigned to one of the six civilizations added by ToroQuest. 
 
-icon
-background?
-trades
-Wind
+##Civilizations
+* **Terra** (Earth)
+* **Gustaberg** (Wind)
+* **Lumens** (Fire)
+* **Aquarius** (Water)
+* **Solaris** (Sun)
+* **Wolf** (Moon)
 
-##Fire
+## Village Keep
+The village keeps is a new structure added by ToroQuest that houses the village lord and many guards.
 
-##Water
+## Village Shop
+Each village now can have a couple shops.  Shops are where you can find shopkeepers.
 
-##Sun
+## Village Barracks
 
-##Moon
+## Guard Tower
 
