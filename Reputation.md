@@ -1,17 +1,21 @@
-Every player in the game has an independent repuation level with every civilization.  All players start with a reputation level of 0. There are seven reputations levels supported:
+Every player in the game has an independent reputation level with each civilization.  All players start with a reputation level of 0 (drifter). When a player is inside a civilization boundary a small GUI will be displayed showing the players current reputation and reputation level along with an icon representing the civilization.
+
+--GUI SCREENSHOT--
+
+There are seven reputations levels supported:
 * **Hero** (1000 or greater)
 * **Ally** (100 or greater)
 * **Friend** (10 or greater)
 * **Drifter** (-9 to 9)
 * **Outcast** (-10 or less)
 * **Enemy** (-100 or less)
-* **Villian** (-1000 or less)
+* **Villain** (-1000 or less)
 
-Each repuation level can change aspects of the game.  For example as your repuation increases, the price of items you buy from the village [shopkeeper](Entities#shopkeeper) decrease. [Guards](Entities#guard) and [sentries](Entities#sentry) will start attacking you if reputation level falls to outcast or lower.
+Each reputation level can change aspects of the game.  For example as your reputation increases, the price of items you buy from the village [shopkeeper](Entities#shopkeeper) decrease. [Guards](Entities#guard) and [sentries](Entities#sentry) will start attacking you if reputation level falls to outcast or lower.
 
-Repuation can gained and lost through various means. 
+Reputation can gained and lost through various means. 
 
-Ways to gain repuation:
+Ways to gain reputation:
 * planting crops
 * breeding livestock
 * killing mobs
@@ -19,11 +23,8 @@ Ways to gain repuation:
 * donating to the [Village Lord](Entities#village-lord) (in development)
 * complete quests (in development)
 
-Ways to lose repuation:
-
-
-img
-
-- ways to gain an lose rep
-- reputation levels
-- GUI
+Ways to lose reputation:
+* kill animals
+* harvest crops
+* attacking the [Village Lord](Entities#village-lord)
+* killing villagers, [guards](Entities#guard) or [sentries](Entities#sentry)
