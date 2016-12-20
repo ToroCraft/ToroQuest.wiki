@@ -3,13 +3,13 @@ Every player in the game has an independent reputation level with each civilizat
 --GUI SCREENSHOT--
 
 ### Reputation Levels:
-* **Hero** (1000 or greater)
-* **Ally** (100 or greater)
-* **Friend** (10 or greater)
-* **Drifter** (-9 to 9)
-* **Outcast** (-10 or less)
-* **Enemy** (-100 or less)
 * **Villain** (-1000 or less)
+* **Enemy** (-100 or less)
+* **Outcast** (-10 or less)
+* **Drifter** (-9 to 9)
+* **Friend** (10 or greater)
+* **Ally** (100 or greater)
+* **Hero** (1000 or greater)
 
 Each reputation level can change aspects of the game.  For example as your reputation increases, the prices of items that you buy from the village [shopkeeper](Entities#shopkeeper) decrease. [Guards](Entities#guard) and [sentries](Entities#sentry) will start attacking you if your reputation level falls to outcast or lower.
 
