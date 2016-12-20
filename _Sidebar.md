@@ -1,10 +1,10 @@
-##[Reputation](Reputation)
+###[Reputation](Reputation)
 
-##[Civilizations](Civilizations)
+###[Civilizations](Civilizations)
 
-##[Items](Items)
+###[Items](Items)
 
-##[Entities](Entities)
+###[Entities](Entities)
 
-##[Structures](Structures)
+###[Structures](Structures)
 
