@@ -19,7 +19,7 @@ Each reputation level can change aspects of the game.  For example as your reput
 * killing mobs
 * placing valuable blocks
 * donating to the [Village Lord](Entities#village-lord) (in development)
-* complete quests (in development)
+* completing quests (in development)
 
 ### Ways to lose reputation:
 * killing animals
