@@ -1,6 +1,6 @@
 Every player in the game has an independent reputation level with each civilization.  All players start with a reputation level of 0 (drifter). When a player is inside a civilization, a display will show the player's current reputation and reputation level along with an icon representing the civilization.
 
-![Reputation HUD](http://i.imgur.com/39p1eP6.png)
+![Reputation HUD](http://i.imgur.com/dOMAkg1.png)
 
 ### Reputation Levels:
 * **Villain** (-1000 or less)
