@@ -11,12 +11,12 @@ ToroQuest builds upon vanilla Minecraft villages, giving them new structures and
 * **Wolf** (Moon)
 
 ## Village Keep
-The village keeps is a new structure added by ToroQuest that houses the village lord and many guards.
+The village keeps is a new structure added by ToroQuest that houses the [Village Lord](Entities#village-lord) and many guards.
 
 <img src="http://i.imgur.com/T4ibdGl.png" width="400"/>
 
 ## Village Shop
-Each village now can have a couple shops.  Shops are where you can find shopkeepers.
+Each village now can have a couple shops.  Shops are where you can find [Shopkeepers](Entities#shopkeeper).
 
 <img src="http://i.imgur.com/B4WbFSN.png" width="400"/>
 
