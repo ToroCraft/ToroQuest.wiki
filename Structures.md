@@ -1,5 +1,5 @@
 ##Mage Tower
 
-##Village Buildings
+##Graveyard
 
 ##Monolith
