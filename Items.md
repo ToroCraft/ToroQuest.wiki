@@ -6,21 +6,20 @@
 ![Fire Sword](http://i.imgur.com/PrJdxVC.png)
 
 ## Diamond Battle Axe
-![Diamond Battle Axe]http://i.imgur.com/ipckhNX.png)
-
+![Diamond Battle Axe](http://i.imgur.com/ipckhNX.png)
 
 ## Samurai Armor
-![Obsidian Sword](http://i.imgur.com/YUKB9V4.png)
+![Samurai Armor](http://i.imgur.com/Sc58atY.png)
 
 ## Royal Armor
-![Obsidian Sword](http://i.imgur.com/ULlYfvY.png)
+![Royal Armor](http://i.imgur.com/ULlYfvY.png)
 
 ## Toro Armor
-![Obsidian Sword](http://i.imgur.com/JHXadH2.png)
+![Toro Armor](http://i.imgur.com/JHXadH2.png)
 
 ## Royal Armor
-![Obsidian Sword](http://i.imgur.com/YUKB9V4.png)
+![Royal Armor](http://i.imgur.com/YUKB9V4.png)
 
 ## Toro Leather
-![Obsidian Sword](http://i.imgur.com/YUKB9V4.png)
+![Toro Leather](http://i.imgur.com/YUKB9V4.png)
  
