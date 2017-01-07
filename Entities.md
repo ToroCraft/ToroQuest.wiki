@@ -18,6 +18,10 @@
 <img src="http://i.imgur.com/rUDc1FU.png" width="275">
 
 ## Village Lord
-<img src="http://i.imgur.com/YbqXOXa.png" width="250">
+<img src="http://i.imgur.com/2CkJXmF.png" width="250">
 
 ## Shopkeeper
+<img src="http://i.imgur.com/4Xqcrdo.png" width="250">
+
+## Fugitive
+<img src="http://i.imgur.com/4Xqcrdo.png" width="250">
