@@ -28,8 +28,5 @@ Toro leather is dropped when [toro](Entities#toro) entities are killed.  It is u
 ## Toro Armor
 <img src="http://i.imgur.com/JHXadH2.png" width="150">
 
-## Royal Armor
-<img src="http://i.imgur.com/ULlYfvY.png" width="150">
-
 
  
