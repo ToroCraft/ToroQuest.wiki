@@ -6,6 +6,7 @@
 <img src="http://i.imgur.com/EDmqD1y.png" width="250">
 
 ## Overseer
+<img src="http://i.imgur.com/P9EkfWq.png" width="275">
 
 ## Guard
 <img src="http://i.imgur.com/l9g5e62.png" width="250">
