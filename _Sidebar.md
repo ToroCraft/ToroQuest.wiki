@@ -1,6 +1,6 @@
-###[Reputation](Reputation)
-
 ###[Civilizations](Civilizations)
+
+###[Reputation](Reputation)
 
 ###[Items](Items)
 
