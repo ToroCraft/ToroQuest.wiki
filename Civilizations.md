@@ -1,4 +1,6 @@
-ToroQuest builds upon vanilla Minecraft villages, giving them new structures and entities.  Every village is randomly assigned to one of the six civilizations added by ToroQuest. 
+ToroQuest builds upon vanilla Minecraft villages, giving them new structures and entities.  Every village is randomly assigned to one of the six civilizations and becomes a province of that civilization.  Every province has a name and usually a keep where the Village Lord can be found. If a player inside a province the reputation HUD will be displayed in the bottom right of the screen.
+
+![Reputation HUD](http://i.imgur.com/dOMAkg1.png)
 
 ##Civilizations
 * **Terra** (Earth)
