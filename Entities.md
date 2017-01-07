@@ -20,6 +20,8 @@
 ## Village Lord
 <img src="http://i.imgur.com/2CkJXmF.png" width="200">
 
+![http://i.imgur.com/zkZ1R7n.png](Quest GUI)
+
 ## Shopkeeper
 <img src="http://i.imgur.com/4Xqcrdo.png" width="200">
 
