@@ -12,7 +12,7 @@ Mages can be found at the top of a [mage tower](Structures#mage-tower).  They ca
 ## Overseer
 <img src="http://i.imgur.com/P9EkfWq.png" width="150">
 
-A deadly entity that is best to avoid. They are found resting on top of [monoliths](Structures#monolith)
+A deadly entity that is best to avoid. They are found resting on top of [monoliths](Structures#monolith).
 
 ## Guard
 <img src="http://i.imgur.com/l9g5e62.png" width="250">
