@@ -17,7 +17,7 @@ Diamond Battle Axes can be bought from [shopkeepers](Entities#shopkeeper) in mos
 ## Toro Leather
 <img src="http://i.imgur.com/IqePaST.png" width="150">
 
-Toro Leather is dropped when [toro](Entities#toro) entities are killed.  Toro Leath is used as an ingredient in crafting many of the special items provided by ToroQuest.
+Toro Leather is dropped when [toro](Entities#toro) entities are killed.  Toro Leather is used as an ingredient in crafting many of the special items provided by ToroQuest.
 
 ## Samurai Armor
 <img src="http://i.imgur.com/Sc58atY.png" width="150">
