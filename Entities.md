@@ -1,18 +1,17 @@
 
 ## Toro
 <img src="http://i.imgur.com/d205mNY.png" width="400">
+**Toros** are the kings of the plains, watching over the cow herds under their protection.  Anyone foolish enough to harm a Toro's cow should watch their back.  If you mess with the bull you get the horns.
 
-Toros spawn in cow herds. When killed they drop [toro leather](Items#toro-leather) instead of traditional leather.
+When killed they drop [Toro Leather](Items#toro-leather) instead of traditional leather.
 
 ## Mage
 <img src="http://i.imgur.com/EDmqD1y.png" width="250">
-
-Mages can be found at the top of a [mage tower](Structures#mage-tower).  They can be quite nasty.
+Dark masters of the primordial forces of the world, **Mages** dwell atop glittering [Mage Towers](Structures#mage-tower) full of arcane horrors and wondrous treasures.  Wielding wind, lightning, and the hordes of the dead, the Mage is a formidable foe.  Disturb his arcane sanctum at your own peril.
 
 ## Overseer
 <img src="http://i.imgur.com/P9EkfWq.png" width="150">
-
-A deadly entity that is best to avoid. They are found resting on top of [monoliths](Structures#monolith).
+Alone, unmoving, the **Overseer** is a mysterious entity.  Floating over inscrutable alien [monoliths](Structures#monolith), Overseers are inscrutable, seemingly-unkillable creatures.  Those that wander too close learn quickly why one should never approach an Overseer.  Consider giving them a wide berth.
 
 ## Guard
 <img src="http://i.imgur.com/l9g5e62.png" width="250">
