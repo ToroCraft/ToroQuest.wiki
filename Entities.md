@@ -2,6 +2,7 @@
 
 ### Shopkeeper
 <img style="float: right;" src="http://i.imgur.com/4Xqcrdo.png" width="150">
+
 Shopkeepers are found in the [village shop](Civilizations#village-shop). They look just like any other village however offer special trades.  They trades a shopkeeper will offer is dependent on the civilization they are found in.
 
 ### Guard
