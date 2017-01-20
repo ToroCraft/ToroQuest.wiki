@@ -2,7 +2,7 @@
 ## Toro
 <img src="http://i.imgur.com/d205mNY.png" width="400">
 
-**Toros** are the kings of the plains, watching over the cow herds under their protection.  Anyone foolish enough to harm a Toro's cow should watch their back.  If you mess with the bull you get the horns.
+**Toros** are the kings of the plains, watching over the cow herds under their protection.  Anyone foolish enough to harm a Toro's cow should watch their backs.  If you mess with the bull you get the horns.
 
 When killed they drop [Toro Leather](Items#toro-leather) instead of traditional leather.
 
