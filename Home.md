@@ -4,12 +4,12 @@ Welcome to the **ToroQuest** wiki.
 
 ToroQuest is a Minecraft mod which adds new entities, structures, dungeons, and civilizations to your world.  With ToroQuest installed, your world will have new and exciting dangers to discover and quests to undertake.
 
-###[Civilizations](Civilizations)
+### [Civilizations](Civilizations)
 
-###[Reputation](Reputation)
+### [Reputation](Reputation)
 
-###[Items](Items)
+### [Items](Items)
 
-###[Entities](Entities)
+### [Entities](Entities)
 
-###[Structures](Structures)
+### [Structures](Structures)
