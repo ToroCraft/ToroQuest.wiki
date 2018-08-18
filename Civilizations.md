@@ -2,7 +2,7 @@ ToroQuest builds upon vanilla Minecraft villages, giving them new structures and
 
 ![Reputation HUD](http://i.imgur.com/dOMAkg1.png)
 
-##Civilizations
+## Civilizations
 * **Terra** (Earth)
 * **Gustaberg** (Wind)
 * **Lumens** (Fire)
